@@ -13,3 +13,5 @@ mvn archetype:generate -DgroupId=com.example -DartifactId=my-app -DarchetypeArti
 
 ```
 
+
+![Arkapp](static/images/screenshot01.png)
